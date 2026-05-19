@@ -7,7 +7,7 @@ import 'mechanics_screen.dart';
 import 'service_screen.dart';
 import 'vehicles_screen.dart';
 import 'db_helper.dart';
-
+import 'settings_screen.dart';
 void main() {
   // 🔥 FIX DATABASE FACTORY ERROR
 
