@@ -63,58 +63,64 @@ class _HomeScreenState extends State<HomeScreen> {
   late List<String> menuItems;
   late List<IconData> icons;
 
-  @override
-  void initState() {
-    super.initState();
+@override
+void initState() {
+  super.initState();
 
-    if (widget.role == "admin" || widget.role == "manager") {
-      pages = [
-        DashboardHome(role: widget.role),
-        const CheckInScreen(),
-        VehiclesScreen(role: widget.role),
-        const ServiceScreen(),
-        const MechanicsScreen(),
-        const ReportsScreen(),
-      ];
+  if (widget.role == "admin" || widget.role == "manager") {
+    pages = [
+      DashboardHome(role: widget.role),
+      const CheckInScreen(),
+      VehiclesScreen(role: widget.role),
+      const ServiceScreen(),
+      const MechanicsScreen(),
+      const ReportsScreen(),
+      SettingsScreen(role: widget.role), // SETTINGS ADDED
+    ];
 
-      menuItems = [
-        "Dashboard",
-        "Check-In",
-        "Vehicles",
-        "Service",
-        "Mechanics",
-        "Reports",
-      ];
+    menuItems = [
+      "Dashboard",
+      "Check-In",
+      "Vehicles",
+      "Service",
+      "Mechanics",
+      "Reports",
+      "Settings", // SETTINGS ADDED
+    ];
 
-      icons = [
-        Icons.dashboard,
-        Icons.local_shipping,
-        Icons.directions_car,
-        Icons.build,
-        Icons.people,
-        Icons.bar_chart,
-      ];
-    } else {
-      // 🔧 Mechanic Access
-      pages = [
-        DashboardHome(role: widget.role),
-        const CheckInScreen(),
-        VehiclesScreen(role: widget.role),
-      ];
+    icons = [
+      Icons.dashboard,
+      Icons.local_shipping,
+      Icons.directions_car,
+      Icons.build,
+      Icons.people,
+      Icons.bar_chart,
+      Icons.settings, // SETTINGS ADDED
+    ];
+  } else {
+    // 🔧 Mechanic Access
+    pages = [
+      DashboardHome(role: widget.role),
+      const CheckInScreen(),
+      VehiclesScreen(role: widget.role),
+      SettingsScreen(role: widget.role), // SETTINGS ADDED
+    ];
 
-      menuItems = [
-        "Dashboard",
-        "Check-In",
-        "Vehicles",
-      ];
+    menuItems = [
+      "Dashboard",
+      "Check-In",
+      "Vehicles",
+      "Settings", // SETTINGS ADDED
+    ];
 
-      icons = [
-        Icons.dashboard,
-        Icons.local_shipping,
-        Icons.directions_car,
-      ];
-    }
+    icons = [
+      Icons.dashboard,
+      Icons.local_shipping,
+      Icons.directions_car,
+      Icons.settings, // SETTINGS ADDED
+    ];
   }
+}
 
   void _logout() {
     Navigator.pushAndRemoveUntil(
