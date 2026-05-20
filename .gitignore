@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+
+#  Flutter/Dart
+lib/
+pubspec.yaml
+pubspec.lock
+.dart_tool/
+*.dart
+analysis_options.yaml
