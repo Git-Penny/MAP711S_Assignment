@@ -1,17 +1,64 @@
-# valentines_garage
+# Valentine's Garage -- Truck Management App
 
-A new Flutter project.
+A mobile application built for Valentine's Garage to manage truck check-ins, mechanic task collaboration , and owner reporting.
+
+---
+
+## Table of Contents 
+
+- [About](#about)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+- [Firebase Setup](#firebase-setup)
+- [Project Structure](#project-structure)
+- [Team](#team)
+
+---
+
+## About
+
+Valentine's Garage needed a digital solution to manage truck repairs more efficiently. This app allows staff to check in vehicles, track their condition and odometer reading, collaboratively manage repair tasks, and give the owner full visibility into what each mechanic worked on.
+
+---
+
+## Features
+
+
+---
+
+## Architecture
+
+
+---
+
+## Tech Stack
+
+
+---
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Firebse Setup
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+---
+
+## Project Structure
+
+
+---
+
+## Team
+
+| Member       | Student No.  |
+|--------|------|
+| Kamwi Mwilima |  223070068  |
+| Rejoice Kaulumah |  224061135  |
+| Penny Kahidulika |  224082175  |
+| Selma Nghinamanu |  224067818  |
+
