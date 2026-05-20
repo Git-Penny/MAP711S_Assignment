@@ -1,4 +1,4 @@
-package com.example.mapprojectvalentinesgaragemanager.data.model
+package com.example.mapprojectvalentinesgaragemanagementsystem.data.model
 
 data class RepairTask(
     val id: String = "",
