@@ -1,4 +1,5 @@
-package com.example.valentinesgarageapp.ui.login
+package com.example.valentinesgarageapp.ui
+import com.example.valentinesgarageapp.R
 
 import android.os.Bundle
 import android.view.LayoutInflater

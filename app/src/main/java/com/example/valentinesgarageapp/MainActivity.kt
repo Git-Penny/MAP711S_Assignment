@@ -1,4 +1,4 @@
-package com.example.valentinesgaragapp
+package com.example.valentinesgarageapp
 
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
