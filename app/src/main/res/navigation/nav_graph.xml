@@ -16,4 +16,13 @@
         android:label="Reports"
         tools:layout="@layout/fragment_reports"/>
 
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.valentinesgarageapp.ui.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_loginFragment_to_reportsFragment"
+            app:destination="@id/reportsFragment"/>
+    </fragment>
+
 </navigation>

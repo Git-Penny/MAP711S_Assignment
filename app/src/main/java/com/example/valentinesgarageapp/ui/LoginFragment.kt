@@ -7,6 +7,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.findNavController
 import com.google.android.material.button.MaterialButton
 import com.google.android.material.textfield.TextInputEditText
 import com.google.firebase.auth.FirebaseAuth
@@ -82,8 +83,7 @@ class LoginFragment : Fragment() {
                     .addOnSuccessListener { document ->
                         val role = document.getString("role")
                         if (role == "owner") {
-                            // TODO: navigate to owner dashboard
-                            // Will add this once Member 4 creates their screen
+                            findNavController().navigate(R.id.action_loginFragment_to_reportsFragment)
                         } else {
                             // TODO: navigate to mechanic home
                             // Will add this once Member 2 creates their screen
