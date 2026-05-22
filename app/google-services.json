@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "173311274735",
-    "project_id": "valentinesgarageapp",
-    "storage_bucket": "valentinesgarageapp.firebasestorage.app"
+    "project_number": "680899745807",
+    "project_id": "valentinesgarageapp-4f517",
+    "storage_bucket": "valentinesgarageapp-4f517.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:173311274735:android:57e5736d6c6beed262351a",
+        "mobilesdk_app_id": "1:680899745807:android:587abdd2af04cf7ffc2b7a",
         "android_client_info": {
           "package_name": "com.example.valentinesgarageapp"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBhnfgWNz7zeEGoUWLUpYd3bvKENX4wcro"
+          "current_key": "AIzaSyDA6XbSaVAky_tzBIR6cQM1jeQPYjsT_xM"
         }
       ],
       "services": {
