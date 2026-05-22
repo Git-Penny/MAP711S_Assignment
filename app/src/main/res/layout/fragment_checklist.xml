@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Repair Checklist"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp"/>
+
+        <CheckBox android:id="@+id/cbBrakes" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Brake Inspection"/>
+        <CheckBox android:id="@+id/cbOil" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Oil Change"/>
+        <CheckBox android:id="@+id/cbTires" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tire Inspection"/>
+        <CheckBox android:id="@+id/cbLights" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Light Inspection"/>
+        <CheckBox android:id="@+id/cbBattery" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Battery Check"/>
+        <CheckBox android:id="@+id/cbEngine" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Engine Inspection"/>
+        <CheckBox android:id="@+id/cbCoolant" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Coolant Level Check"/>
+        <CheckBox android:id="@+id/cbTransmission" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Transmission Inspection"/>
+        <CheckBox android:id="@+id/cbSuspension" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Suspension Check"/>
+        <CheckBox android:id="@+id/cbSteering" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Steering Inspection"/>
+        <CheckBox android:id="@+id/cbExhaust" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Exhaust System Check"/>
+        <CheckBox android:id="@+id/cbAirFilter" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Air Filter Replacement"/>
+        <CheckBox android:id="@+id/cbFuelSystem" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fuel System Inspection"/>
+        <CheckBox android:id="@+id/cbWindshield" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Windshield and Wipers Check"/>
+
+        <EditText
+            android:id="@+id/etNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Add notes here"
+            android:minLines="3"
+            android:gravity="top"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/btnSaveChecklist"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Checklist"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

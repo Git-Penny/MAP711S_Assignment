@@ -8,7 +8,11 @@
     <fragment
         android:id="@+id/loginFragment"
         android:name="com.example.valentinesgarageapp.ui.LoginFragment"
-        android:label="Login" />
+        android:label="Login">
+        <action
+            android:id="@+id/action_loginFragment_to_reportsFragment"
+            app:destination="@id/reportsFragment"/>
+    </fragment>
 
     <fragment
         android:id="@+id/reportsFragment"
@@ -17,12 +21,9 @@
         tools:layout="@layout/fragment_reports"/>
 
     <fragment
-        android:id="@+id/loginFragment"
-        android:name="com.example.valentinesgarageapp.ui.LoginFragment"
-        android:label="Login">
-        <action
-            android:id="@+id/action_loginFragment_to_reportsFragment"
-            app:destination="@id/reportsFragment"/>
-    </fragment>
+        android:id="@+id/checklistFragment"
+        android:name="com.example.valentinesgarageapp.ui.ChecklistFragment"
+        android:label="Checklist"
+        tools:layout="@layout/fragment_checklist"/>
 
 </navigation>
